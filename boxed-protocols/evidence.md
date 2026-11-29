@@ -5,7 +5,7 @@ The inspected baseline is local `main` at `bb97038b`, dated 2026-11-03. The
 local debug compiler reported `plenty 0.8.8 (x86_64-unknown-linux-gnu)`.
 No protocol-object implementation or performance measurement was produced by
 that original investigation. The current implementation is described in the
-[reference](../../../design/language/07-generics/boxed-protocols.md); the harness
+[reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/boxed-protocols.md); the harness
 now tests protocol objects by default. Use `--baseline` with the research-era
 compiler to reproduce the historical rejection below.
 
@@ -169,12 +169,12 @@ ownership and restrictions on implementing-type/generic signatures. The
 separates static bounds, finite error sums and erased error objects; allocation
 while handling allocation failure remains a particular concern.
 
-The [boxed callable reference](../../../design/language/06-functions/05-boxed-callables.md)
+The [boxed callable reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/05-boxed-callables.md)
 is authoritative for the shipped erasure contract. The
-[protocol reference](../../../design/language/07-generics/protocols.md) confirms
+[protocol reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/protocols.md) confirms
 that arbitrary anonymous sums do not forward user protocols, while
 `std.fmt.Formattable` has specific sum forwarding. Its writer-generic method is
-documented in [reporting](../../../design/stdlib/report.md#formatting-contract).
+documented in [reporting](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/report.md#formatting-contract).
 Do not infer general protocol-object support from that special case.
 
 Semantic search was checked fresh against the primary checkout before drafting.

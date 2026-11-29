@@ -2,7 +2,7 @@
 
 **Status: implemented with conservative erasure limits.** Explicit `Box[P]`
 owners support shared/mutable dispatch, fixed protocol arguments and generic
-consumers of the same protocol. The [implemented contract](../../design/language/07-generics/boxed-protocols.md)
+consumers of the same protocol. The [implemented contract](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/boxed-protocols.md)
 is authoritative. This proposal retains the research and design rationale.
 `Shared` cannot contain protocol objects, and construction rejects payloads
 concealing executors, futures, channel endpoints or erased callbacks. Returned borrows, consuming
@@ -74,7 +74,7 @@ for name, item in items.items():
 ```
 
 Protocol boxes are not dictionary keys or set elements. See the current
-[heterogeneous collection lessons](../../tutorial/heterogeneous-collections/index.md)
+[heterogeneous collection lessons](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/heterogeneous-collections/index.md)
 for implemented enum and anonymous-sum alternatives.
 
 ## Why `Box` is explicit
@@ -140,7 +140,7 @@ concrete type disappears from the caller, not allocating memory or selecting
 a function pointer. The estimate is architectural judgment, not a calendar
 estimate or a measured prototype result.
 
-This is independent of [protocol method bodies](../protocol-method-bodies.md).
+This is independent of [protocol method bodies](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/protocol-method-bodies.md).
 Defaults, final methods, private-hook grants, and abstract checking of supplied
 bodies need their own implementation. Boxed objects can initially dispatch the
 accessible inherent methods required by protocols with `pass` bodies.

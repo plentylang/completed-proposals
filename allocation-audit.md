@@ -1,13 +1,13 @@
 # Runtime allocation audit
 
 > **Status: Implemented.** Reconciled with the compiler on 2026-10-10.
-> [Allocation and traps](../../design/language/08-errors/02-allocation-and-traps.md)
+> [Allocation and traps](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/02-allocation-and-traps.md)
 > owns the contract; this page is the per-path audit behind it.
 >
 > **Remaining:** public allocator selection, allocator lifetimes, and routing of
 > container buffers (B13).
 
-The [memory and SIMD assessment](../memory-parallelism-and-simd.md) retains
+The [memory and SIMD assessment](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/memory-parallelism-and-simd.md) retains
 the public allocator and buffer design alternatives. This audit records the
 allocation contract that shipped, not those future APIs.
 
@@ -49,7 +49,7 @@ outer display is not an exception handler. Earlier side effects are not rolled b
 
 `Result` and `Option` wrappers, builtin error payloads, propagation, and native
 entrypoint status conversion need no allocation. A `main` that returns `Err`
-[reports it](../../design/toolchain/01-building/entry-report.md) on standard error
+[reports it](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/entry-report.md) on standard error
 and exits with status one. If formatting the report fails to allocate, it falls
 back to a fixed allocation-free message.
 

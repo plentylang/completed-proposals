@@ -2,16 +2,16 @@
 
 **Status: Implemented within the agreed initial contract.** General anonymous
 sums have shipped, as described in the
-[anonymous-sum reference](../../design/language/03-types/anonymous-sums.md).
+[anonymous-sum reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/anonymous-sums.md).
 It adopts `case cause: Type:` at the case position, grouped types and inline
 normalization/injection/widening, including Result widening and borrowed matching.
 [Human-readable reporting](error-formatting.md) has also shipped.
 Builtin `Failure` stays as a last resort, for when no precise error can be
 written; issue #342 closed after removing the cases that forced erasure. The current
-[propagation reference](../../design/language/08-errors/01-sums-and-propagation.md)
+[propagation reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/01-sums-and-propagation.md)
 remains authoritative. Explicit residual member patterns (`case rest: B | C:`)
 shipped with issue #824. Case guards, implicit residual-set inference and empty sums are
-deferred extensions in B14/B71 of the [backlog](../../backlog.md), not missing
+deferred extensions in B14/B71 of the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md), not missing
 requirements of this completed initial contract. Human-readable presentation is specified separately
 in [formatting and error reports](error-formatting.md). The
 [composition overview](error-composition.md) separates this language feature
@@ -142,7 +142,7 @@ comparisons. Tests of `Failure` itself remain intentional.
 
 The mutual-TLS lesson and installed CLI/data and JSON-service workflows are
 acceptance cases for precise errors and reporting; see the
-[qualification record](../../design/stdlib/http-qualification.md#application-error-composition).
+[qualification record](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-qualification.md#application-error-composition).
 Retaining erasure is a documented policy, not unfinished builtin removal.
 
 ## What sets do not solve

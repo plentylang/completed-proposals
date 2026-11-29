@@ -9,7 +9,7 @@ proposed syntax and are not compiled. File names refer to local `main` at
 
 Each slice is one local PR. Each updates the reference pages, cheat sheet rows
 and tutorial lessons for what it ships, following the
-[development workflow](../../../development/workflow.md).
+[development workflow](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/workflow.md).
 
 1. **Parsing, diagnostics and copyable lists.** Add `Expression::Slice { base,
    start, stop, step }` in `src/frontend.rs`; the postfix loop that builds
@@ -102,25 +102,25 @@ Tutorial:
 
 - New lesson "Take part of a list or text" in
   `tutorial/04-collections/`, after
-  [Transfer or copy ownership](../../../tutorial/04-collections/moves-and-copies.md),
+  [Transfer or copy ownership](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/04-collections/moves-and-copies.md),
   because a slice is a copy. It teaches `xs[a:b]?`, omitted bounds, negative
   positions, `[::-1]`, clamping, and the cost of copying; it shows nested lists
   being deep-copied, and recommends a `range` loop or pipeline over the source
   when the copy is only iterated.
-- [Build text with recoverable allocation](../../../tutorial/03-absence/allocating-text.md)
+- [Build text with recoverable allocation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/03-absence/allocating-text.md)
   mentions `text[a:b]?` as another allocating text operation.
-- [Byte buffers](../../../tutorial/08-resources/24-byte-buffers.md) keeps
+- [Byte buffers](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/08-resources/24-byte-buffers.md) keeps
   `frame.slice(1, 3)?` where the function's error type is `BytesError`, and
   notes the syntax.
 
 Review other lessons and `stdlib/std/*.plenty` for `.slice(` calls and manual
 sub-range loops that the syntax states more clearly, following the
-[tutorial guidelines](../../../tutorial/index.md). The standard library has 45
+[tutorial guidelines](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/index.md). The standard library has 45
 `.slice(` calls; migrate only where the result is clearer, as a separate PR.
 
 Status updates when the work lands: this proposal's status blocks, the
 [string design](../strings.md) note "slice syntax remains a B12
-candidate", and the [proposals index](../../index.md).
+candidate", and the [proposals index](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/index.md).
 
 ## Backlog note
 

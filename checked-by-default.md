@@ -3,10 +3,10 @@
 > **Status: Implemented and merged.** Local PR #886 and its proxy-fixture
 > dependency #918 are merged into `main`. Function-level arithmetic boundaries,
 > lexical `unchecked:`, independent closure contracts and coordinated repository
-> adoption shipped. [Validation evidence](../../completed-work/checked-default-validation.md)
+> adoption shipped. [Validation evidence](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/checked-default-validation.md)
 > preserves the original bounded observations, failures and provenance; merging
 > does not establish universal performance or ABI coverage. Remaining B14
-> conveniences stay in the [backlog](../../backlog.md).
+> conveniences stay in the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## Recommendation
 
@@ -106,7 +106,7 @@ must move to that form or validate explicitly before the mode can apply.
 > **Superseded 2026-11-12:** the `--unchecked` build mode and the
 > `unchecked trap:` spelling were removed. Every `unchecked:` suite traps on a
 > violation. See the
-> [numeric reference](../../design/language/03-types/numbers.md#unchecked-blocks).
+> [numeric reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/numbers.md#unchecked-blocks).
 
 `unchecked` is contextual, like `checked`: only `unchecked:` followed by a
 newline opens a suite; an existing typed binding `unchecked: i64 = 0` remains

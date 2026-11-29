@@ -11,7 +11,7 @@ The legacy response Reader bridge remains available beside typed response
 reads and partial body-collection progress.
 
 The agreed B71 acceptance batch is complete. Floating-point report formatting,
-dynamic error objects and other additive extensions remain in [B71](../../backlog.md);
+dynamic error objects and other additive extensions remain in [B71](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md);
 the benchmark-template migration stays deferred during performance comparisons.
 The companion [error sets](error-sets.md) page records the sum contract and
 the last-resort role of builtin `Failure`; [formatting](error-formatting.md)
@@ -22,10 +22,10 @@ records the shipped enum-capable reporting design.
 
 | Question | Design and current contract |
 | --- | --- |
-| How do I deliberately translate an error? | Mapping below; [`std.error`](../../design/stdlib/error.md) |
-| How do I retain several possible error types? | [Anonymous-sum design](error-sets.md); [current sums](../../design/language/03-types/anonymous-sums.md) |
-| How do I present an error to a person? | [Completed reporting design](error-formatting.md); [`std.report`](../../design/stdlib/report.md) |
-| How do stream adapters preserve a transport cause? | [Experiment and production evidence](error-composition/streams-and-evidence.md); [`std.io.typed`](../../design/stdlib/io-typed.md), [`std.http.typed`](../../design/stdlib/http-typed.md) |
+| How do I deliberately translate an error? | Mapping below; [`std.error`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/error.md) |
+| How do I retain several possible error types? | [Anonymous-sum design](error-sets.md); [current sums](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/anonymous-sums.md) |
+| How do I present an error to a person? | [Completed reporting design](error-formatting.md); [`std.report`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/report.md) |
+| How do stream adapters preserve a transport cause? | [Experiment and production evidence](error-composition/streams-and-evidence.md); [`std.io.typed`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/io-typed.md), [`std.http.typed`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-typed.md) |
 
 ## Problem and recommendation
 
@@ -77,8 +77,8 @@ The operation consumes `Result[T, E]` and a mapper constrained by
 `F: OnceCallable[[E], G]`, returning `Result[T, G]`.
 The implemented `std.error.map_error(result, mapper)` provides these semantics
 as an ordinary library function. Method syntax remains an ergonomic choice,
-not required semantics. See [the reference](../../design/stdlib/error.md#explicit-error-mapping)
-and [the tutorial](../../tutorial/03-absence/error-details.md).
+not required semantics. See [the reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/error.md#explicit-error-mapping)
+and [the tutorial](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/03-absence/error-details.md).
 
 - Evaluate the result and mapper expressions once, left to right.
 - Invoke the mapper exactly once on `Err`, never on `Ok`.
@@ -140,7 +140,7 @@ written (issue #342); an erased error container and heterogeneous cause-chain in
 
 ## Removing the stream error side channel
 
-Current [parameterized protocols](../../design/language/07-generics/protocols.md)
+Current [parameterized protocols](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/protocols.md)
 already substitute type arguments in result positions. A minimal `Source[E]`
 and generic reader using an enum error type also passed the local debug compiler
 smoke check. Prototype the following
@@ -188,7 +188,7 @@ caller receives the full cause directly. Mapping alone cannot achieve this.
 
 The [evidence companion](error-composition/streams-and-evidence.md) records the
 mapper comparisons, prototype tests and production adoption. The
-[HTTP qualification record](../../design/stdlib/http-qualification.md#application-error-composition)
+[HTTP qualification record](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-qualification.md#application-error-composition)
 records the installed CLI/data and JSON-service acceptance. The criteria below
 preserve the checks that motivated those changes.
 

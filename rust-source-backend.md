@@ -5,7 +5,7 @@
 > is planned. The design and measured experiments below remain a historical
 > record; the developer spike and experiment sources are retained.
 > Cranelift remains the production backend. This decision does not reject
-> [Rust dependency integration](../rust-crate-dependencies.md), which remains B17.
+> [Rust dependency integration](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/rust-crate-dependencies.md), which remains B17.
 
 ## Decision
 
@@ -36,7 +36,7 @@ current runtime representations would preserve more behavior but expose a
 Plenty runtime API to Rust users. Prefer a small shared native-type subset,
 with explicit wrappers for richer Plenty values.
 
-The [Rust crate investigation](../rust-crate-dependencies.md) already includes an
+The [Rust crate investigation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/rust-crate-dependencies.md) already includes an
 actual restricted Plenty-to-Rust emitter alongside two native adapter routes.
 This proposal develops the source-backend direction as its own architectural
 choice. It does not overturn that investigation's lower-cost recommendation
@@ -65,7 +65,7 @@ differ. The independent Rust check is valuable defense and catches emitter
 mistakes, but a supported Plenty program rejected by emitted Rust is a backend
 problem, not a reason to silently redefine the language.
 
-Start from the [existing structured operations](../../design/toolchain/02-architecture/frontend.md)
+Start from the [existing structured operations](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/frontend.md)
 and their construction sites, not Cranelift IR or assembly. `src/op.rs` already
 retains typed slots, structured branches/loops, `Loan`, `Access`, `Site`, `Try`
 cleanup and `DropLocal` operations. It is not devoid of ownership information.
@@ -122,4 +122,4 @@ The [semantic contract](rust-source-backend/contract.md) describes the hard
 boundaries. [Probe evidence and adoption criteria](rust-source-backend/evidence.md)
 record what ran and the adoption criteria considered before rejection. These
 criteria are historical, with no further implementation planned. Other backend
-and dependency work remains in the [backlog](../../backlog.md).
+and dependency work remains in the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).

@@ -3,7 +3,7 @@
 > **Status: Implemented (2026-11-14).**
 > Resolved source identities, edge-specific version-2 locks, targeted updates,
 > graph inspection and explicit shared-resource restrictions are implemented.
-> The [package reference](../../design/toolchain/01-building/packages.md#dependencies)
+> The [package reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/packages.md#dependencies)
 > describes current behavior. Registry selection and automatic semver solving
 > remain separate B17 work; this design adds neither.
 
@@ -98,7 +98,7 @@ protocol method signatures; aliases cannot erase it. Diagnostics and IDE results
 both versions, source/revision distinctions and paths from the root to each
 declaration. Avoid an unexplained “expected Point, found Point.”
 
-[Plenty protocols](../../design/language/07-generics/protocols.md) already match
+[Plenty protocols](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/protocols.md) already match
 accessible inherent methods structurally, including exact receivers, parameter
 and result types. A concrete class from either version can satisfy a consumer's
 protocol when its methods meet that contract. No shared protocol declaration
@@ -107,7 +107,7 @@ for contracts expressed in common builtin or standard-library types.
 
 A method returning C 1.1's Point cannot satisfy a requirement returning C 1.2's
 Point. Distinct protocol declarations likewise do not become interchangeable
-boxed protocol identities: existing [box restrictions](../../design/language/07-generics/boxed-protocols.md)
+boxed protocol identities: existing [box restrictions](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/boxed-protocols.md)
 still apply. Multiple-version support changes package identity, not protocol
 matching or implicit conversions. Behavioral compatibility and shared state
 remain outside what signature matching proves.

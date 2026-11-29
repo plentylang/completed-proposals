@@ -2,15 +2,15 @@
 
 The formatter families were subsequently unified for issue #634. Current
 reports use `format[W](self, output: &mut std.fmt.Formatter[W])` and the shared
-`std.fmt.FormatError`; see [the report reference](../../design/stdlib/report.md).
+`std.fmt.FormatError`; see [the report reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/report.md).
 The concrete destination design below records the original implementation.
 
 > **Status: Implemented.** Enum methods, ordinary enum protocol satisfaction,
-> the concrete [`std.report`](../../design/stdlib/report.md) formatting core,
+> the concrete [`std.report`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/report.md) formatting core,
 > dispatch over anonymous sums, entrypoint selection, and typed context
-> formatting have shipped. [Entry reports](../../design/toolchain/01-building/entry-report.md),
-> [formatting](../../design/facilities/01-builtins/formatting.md), and
-> [`std.error`](../../design/stdlib/error.md) define current behavior.
+> formatting have shipped. [Entry reports](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/entry-report.md),
+> [formatting](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/01-builtins/formatting.md), and
+> [`std.error`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/error.md) define current behavior.
 >
 > Floating-point report formatting and dynamic cause-chain interfaces are
 > extensions, not prerequisites for this completed core. The
@@ -18,7 +18,7 @@ The concrete destination design below records the original implementation.
 > `Failure` as a last resort after removing the cases that forced erasure.
 > The [composition overview](error-composition.md) explains how mapping,
 > sums, reporting, and typed streams fit together; remaining work stays in
-> B71 of the [backlog](../../backlog.md).
+> B71 of the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## Separate data, presentation, and reporting
 

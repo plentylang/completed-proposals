@@ -16,7 +16,7 @@ below remain separate evidence; they are not implemented by that scalar emitter.
 
 ## What is already generated
 
-The [Rust dependency experiment](../../rust-crate-dependencies/evidence.md) has
+The [Rust dependency experiment](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/rust-crate-dependencies/evidence.md) has
 an actual restricted emitter in `experiments/rust-crates/run.py`. It checks
 Plenty against declared API stubs, reparses a small accepted subset and emits
 calls, borrows and checked arithmetic to Rust source. A real regex owner and
@@ -89,4 +89,4 @@ unchecked lowering, stop expansion and prefer the generated-adapter route.
 If safe monomorphic library exports work with a small support layer, that alone
 can be worthwhile without committing to a whole-language compiler replacement.
 This gate records the technical criteria considered before rejection; it is
-not scheduled work. [B20](../../../backlog.md) retains the separate GCC assessment.
+not scheduled work. [B20](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md) retains the separate GCC assessment.

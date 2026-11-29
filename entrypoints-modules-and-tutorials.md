@@ -5,17 +5,17 @@
 >
 > - **Entry point: implemented.** A parameterless `main` returns `()`, `i32`,
 >   `Result[(), E]`, or `Result[i32, E]`; see
->   [entry point](../../design/language/02-source/entrypoint.md) and
->   [entry reports](../../design/toolchain/01-building/entry-report.md).
+>   [entry point](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/entrypoint.md) and
+>   [entry reports](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/entry-report.md).
 > - **Modules: implemented.** Absolute imports, aliases, `pub` visibility, and
->   library checking; see [modules](../../design/language/02-source/modules.md) and
->   [visibility](../../design/language/02-source/visibility.md). The source root
+>   library checking; see [modules](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/modules.md) and
+>   [visibility](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/visibility.md). The source root
 >   flag is `--module-root DIR`.
 > - **Executable lessons: implemented as executable Markdown; literate sources
 >   not adopted.** `tests/test_tutorial.rs` runs every `plenty` and
 >   `plenty-error` fence in the tutorial and `design/examples/` pages, in
 >   `SUMMARY.md` order; see
->   [runnable documentation](../../development/workflow.md#runnable-documentation).
+>   [runnable documentation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/workflow.md#runnable-documentation).
 >
 > **Literate lesson sources (B21): not adopted.** Reviewed on 2026-10-24 against
 > the tutorial at `161e1c63`: 213 tutorial pages plus `design/examples/`, with
@@ -37,12 +37,12 @@
 > Literate sources would add a manifest, a renderer, a `--check` comparison of
 > generated pages, and a migration of every page, and authors would edit one file
 > while reviewers read another. The one clear gain, editor and
-> [language server](../../design/toolchain/01-building/language-server.md)
+> [language server](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/language-server.md)
 > diagnostics while drafting, does not require generating the book: a draft can
 > be written in a scratch `.plenty` file and pasted into its fence. The question
 > of comment blocks versus sidecar expectation files is therefore closed.
 >
-> **Shipped since this proposal:** [packages](../../design/toolchain/01-building/packages.md)
+> **Shipped since this proposal:** [packages](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/packages.md)
 > provide manifests, locked path/Git dependencies, workspaces, package commands,
 > and per-target build reuse. Import cycles are rejected.
 > **Remaining (B17):** re-exports and finer module caching/reuse. Registry

@@ -2,7 +2,7 @@
 
 [Parent proposal](../compiler-refactoring.md). No lowered-module cache is
 implemented by this design. The
-[module-cache investigation](../../../development/module-cache-investigation.md)
+[module-cache investigation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/module-cache-investigation.md)
 is the evidence baseline; this page describes the boundary it requires.
 
 ## Evidence and limits

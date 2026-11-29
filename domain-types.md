@@ -1,14 +1,14 @@
 # Positive and NonNegative integer domain types
 
 **Status: Implemented.** The language types are recorded in
-[B95](../../completed-work/language-and-tooling.md#b95-integer-domain-types)
+[B95](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/language-and-tooling.md#b95-integer-domain-types)
 and the std migration in
-[B95 std limits](../../completed-work/language-and-tooling.md#b95-std-limit-domains).
-The [numbers reference](../../design/language/03-types/numbers.md#positive-and-non-negative-integers)
+[B95 std limits](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/language-and-tooling.md#b95-std-limit-domains).
+The [numbers reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/numbers.md#positive-and-non-negative-integers)
 defines the types and the
-[std conventions](../../design/stdlib/conventions.md#invalid-arguments) the
+[std conventions](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/conventions.md#invalid-arguments) the
 parameter rule. What shipped differs from the tables below as listed in
-[As shipped](#as-shipped); [`Bounded`](../../design/language/03-types/bounded.md)
+[As shipped](#as-shipped); [`Bounded`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/bounded.md)
 now has its own implementation under B96, and a compile-time check of fixed
 ceilings is issue #686.
 
@@ -48,7 +48,7 @@ today.
 | Relation to `NonZero` | Separate nominal types; `NonZero.from(p)` and `NonNegative.from(p)` widen a `Positive` |
 | Copy, format, hash | As `NonZero`: copies, prints as its integer, valid dictionary key |
 | `len()` | Unchanged, returns `i64`; no implicit conversion |
-| Sizes | Stay `i64` ([integer types](../../design/stdlib/conventions.md#integer-types)); only the wrapper is new |
+| Sizes | Stay `i64` ([integer types](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/conventions.md#integer-types)); only the wrapper is new |
 
 ## The types
 
@@ -106,7 +106,7 @@ def main() -> Result[(), IoError | RangeError]:
   two conversions.
 
 `RangeError` is the error every integer narrowing already uses
-([checked conversion](../../design/facilities/01-builtins/numbers.md#checked-conversion)),
+([checked conversion](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/01-builtins/numbers.md#checked-conversion)),
 so one error type covers `i32.try_from`, `NonZero.try_from`,
 `Positive.try_from` and `NonNegative.try_from`, and a function that does
 several returns `Result[_, RangeError]` without a union. It has one variant,
@@ -137,7 +137,7 @@ is a compile error for a `Positive`.
 | `==`, `!=`, `<`, `<=`, `>`, `>=` | `bool` | `bool` | Same-type operands or a literal |
 
 Overflow in `+` and `*` traps, or is an `Err` in a
-[`checked:` block](../../design/language/03-types/numbers.md#checked-blocks), so a
+[`checked:` block](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/numbers.md#checked-blocks), so a
 sum cannot wrap to a negative value. A comparison with a literal outside the
 domain, such as `size > 0` for a `Positive`, is a compile error, as
 `step == 0` is for `NonZero`: the literal is not a `Positive`. `n >= 0` for a
@@ -234,7 +234,7 @@ are unchanged except where noted, and follow PR #804 where it changes them.
 
 The two builtins move from `u64` to `Positive[i64]` rather than to
 `NonZero[u64]`, which removes their listed deviation from the
-[integer-type convention](../../design/stdlib/conventions.md#integer-types) in
+[integer-type convention](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/conventions.md#integer-types) in
 the same break ([decision 2](#decisions), issue #665).
 
 ### Group B: the call loses this failure; the error type keeps the variant for other causes
@@ -343,7 +343,7 @@ migration (2026-11-02):
   above `max_heap_limit`. `quantiles_from_bytes` and
   `frequent_items_from_bytes` had no ceiling and gained none. The compile-time
   rejection of a literal or module constant above a ceiling is implemented with
-  [std-only declaration metadata](../../design/toolchain/02-architecture/frontend.md#std-ceiling-checking)
+  [std-only declaration metadata](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/frontend.md#std-ceiling-checking)
   (issue #686); dynamic inputs retain the runtime guards.
 - **Constants.** A module constant could not have a domain type, so std
   passed constant limits through private getters such as
@@ -390,7 +390,7 @@ def configured(settings: &Settings) -> Result[Positive[i64], AppError]:
 
 - **`Bounded[T, lo, hi]`.** States every domain in the tables, including
   ceilings and `>= 2`. Initially deferred in favor of two fixed domains;
-  [bounded integers](../../design/language/03-types/bounded.md) now implement
+  [bounded integers](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/bounded.md) now implement
   this as a separate type using B83 value parameters. The arithmetic rules
   would depend on the bounds: `Bounded[i64, 1, 64] + 1` has no
   simple result type. `Bounded` therefore uses explicit `.get()` for arithmetic;
@@ -452,7 +452,7 @@ def configured(settings: &Settings) -> Result[Positive[i64], AppError]:
    each module changes once.
 5. Delivered in issue #664: `//` and `%` with a plain integer dividend and a
    `NonZero` or `Positive` divisor, without the zero check. See
-   [nonzero arithmetic](../../design/language/03-types/numbers.md#nonzero-integers).
+   [nonzero arithmetic](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/numbers.md#nonzero-integers).
 
 PR #804 merges first; this work changes the same std error types.
 

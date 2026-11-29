@@ -2,7 +2,7 @@
 
 Companion to the [multiple-version proposal](../multiversion-dependencies.md).
 The shared-resource restriction described here is implemented; see the
-[package contract](../../../design/toolchain/01-building/packages.md#explicit-shared-resources). External documentation
+[package contract](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/packages.md#explicit-shared-resources). External documentation
 was checked on 2026-11-09; the evidence demonstrates failure modes, not their
 frequency across an ecosystem.
 

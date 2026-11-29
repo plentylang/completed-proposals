@@ -1,12 +1,12 @@
 # Bundled HTTP acceptance
 
 > **Status: Implemented and qualified for x86-64 Linux GNU.** The
-> [HTTP framing layer](../../design/stdlib/http.md),
-> [client](../../design/stdlib/http-client.md), [server](../../design/stdlib/http-server.md),
-> [TLS](../../design/stdlib/tls.md), and deployment helpers ship over checked native
+> [HTTP framing layer](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http.md),
+> [client](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-client.md), [server](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-server.md),
+> [TLS](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/tls.md), and deployment helpers ship over checked native
 > I/O effects and bounded workers. The server parks request heads and TLS
 > handshakes, supports signal-driven draining, and passes nginx/Caddy
-> reverse-proxy tests, which CI runs. The [qualification record](../../design/stdlib/http-qualification.md)
+> reverse-proxy tests, which CI runs. The [qualification record](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/http-qualification.md)
 > records every B66 gate passing, including coverage-guided fuzzing, retained
 > corpora, resource-failure tests and installed offline application checks.
 > Issue #103 is closed. The linked references own the production-readiness
@@ -14,10 +14,10 @@
 > HTTP/2, HTTP/3 and additional platforms are outside this completed scope;
 > the requirements below preserve the original design rationale.
 
-The [library scope](../standard-library-scope.md) supplies the broader context.
+The [library scope](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/standard-library-scope.md) supplies the broader context.
 [Typed stream composition](error-composition.md) has also shipped through HTTP
 client adoption; its API acceptance is distinct from these server qualification
-gates. [Platform qualification](../cross-platform/delivery.md)
+gates. [Platform qualification](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/cross-platform/delivery.md)
 also remains distinct from HTTP behavior on the current supported host.
 
 The bundled server should remain usable in production without requiring a

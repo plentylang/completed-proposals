@@ -2,12 +2,12 @@
 
 > Companion to [checked arithmetic by default](../checked-by-default.md).
 > **Repository adoption and bounded validation complete.**
-> [Collected results and limits](../../../completed-work/checked-default-validation.md)
+> [Collected results and limits](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/checked-default-validation.md)
 > cover the isolated host gate, all controlled timing/profile jobs, representative
 > optimized code, native/export audit and compiler benchmark-template adoption.
 > Local PRs #886 and #918 have since merged. This remains bounded evidence,
 > not universal performance/ABI coverage. Remaining **B14**
-> conveniences stay in the [backlog](../../../backlog.md).
+> conveniences stay in the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## Current implementation
 
@@ -325,7 +325,7 @@ partial-mutation failures, pass alongside 15 arithmetic tests, formatting and
 strict workspace/all-target Clippy. These functional checks are not new timing
 samples. Frozen comparison inputs remain unchanged.
 
-The [validation record](../../../completed-work/checked-default-validation.md) gives
+The [validation record](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/checked-default-validation.md) gives
 paired timing distributions, attributed allocation values, static code counts,
 source bridging and observation limits. Neither PR is merged; the proxy fixture
 patch remains only in the explicitly approved isolated validation fork.

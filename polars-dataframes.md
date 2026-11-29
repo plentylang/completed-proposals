@@ -1,12 +1,12 @@
 # Dataframes backed by Polars
 
-> **Status: Implemented within the agreed foundation scope as [`std.dataframe`](../../design/stdlib/dataframe.md).**
+> **Status: Implemented within the agreed foundation scope as [`std.dataframe`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/dataframe.md).**
 > It uses a separately built optional Polars engine, bulk numeric transfers
 > and explicit expression plans. `clist` remains a distinct lightweight mutable
 > collection. The text below records the original spike and its rationale;
 > the reference describes the supported API. See the
 > [original measurements](polars-dataframes/evidence.md) and
-> [B76 in the backlog](../../backlog.md) for future priorities.
+> [B76 in the backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md) for future priorities.
 
 ## Why use an existing engine?
 

@@ -198,4 +198,4 @@ These measurements cannot establish owner cleanup, native Rust borrowing,
 fallible allocation, collection interoperability or arbitrary crate support.
 They qualify a restricted compiler experiment. The broader proposal's adoption
 criteria remain historical after rejection; no follow-up is planned. Other backend
-work remains in [B20](../../../backlog.md).
+work remains in [B20](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).

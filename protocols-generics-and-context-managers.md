@@ -1,17 +1,17 @@
 # Generics, structural protocols, context managers, and error propagation
 
 > **Status: Implemented.** Proposed 2026-10-05; all four parts shipped.
-> [Generics](../../design/language/07-generics/index.md),
-> [protocols](../../design/language/07-generics/protocols.md),
-> [resource scopes](../../design/language/08-errors/03-resource-scopes.md), and
-> [sums and propagation](../../design/language/08-errors/01-sums-and-propagation.md)
+> [Generics](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/index.md),
+> [protocols](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/protocols.md),
+> [resource scopes](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/03-resource-scopes.md), and
+> [sums and propagation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/01-sums-and-propagation.md)
 > own the contract.
 >
 > **Shipped differently:** a protocol requirement ends in `:` with a `pass`
 > body, and the protocol's own name stands for the implementer; there is no
 > `Self`. Generic bodies are checked for each concrete instance, not
 > symbolically against their bounds. `?` supports lossless
-> [anonymous-sum widening](../../design/language/03-types/anonymous-sums.md)
+> [anonymous-sum widening](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/anonymous-sums.md)
 > and may erase an error to `Failure` as a deliberate last resort.
 > `File` is a builtin context manager. `with &mut existing`, returned
 > references, and a `Result`-returning `main` shipped.
@@ -21,7 +21,7 @@
 > protocol values, fallible `__exit__`, `yield` inside `with`, and `?` in
 > generators are unscheduled.
 
-The [protocol-body proposal](../protocol-method-bodies.md) records the later
+The [protocol-body proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/protocol-method-bodies.md) records the later
 agreed default/final method and private-hook design; none of it is implemented
 by this completed proposal. [Error composition](error-composition.md)
 connects the shipped sum, mapping, and reporting extensions.
@@ -180,7 +180,7 @@ allocation-free error carrier or an equivalent verified lowering; reusing an
 existing container is insufficient if its type metadata or ownership contract
 changes. Error mapping performed explicitly by user code may itself be fallible,
 but the primitive propagation path and OOM error construction must work without
-allocating. See [memory, parallelism, and SIMD](../memory-parallelism-and-simd.md).
+allocating. See [memory, parallelism, and SIMD](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/memory-parallelism-and-simd.md).
 
 Rust supplies a familiar precedent but permits conversion on `Result` error
 propagation. Plenty should initially require exact error types and explicit

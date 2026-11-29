@@ -1,6 +1,6 @@
 # Boxed protocol object contract
 
-**Implementation note:** the [current reference](../../../design/language/07-generics/boxed-protocols.md) describes delivered behavior. This page preserves the original design and qualification plan; research-era implementation statements below are historical.
+**Implementation note:** the [current reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/boxed-protocols.md) describes delivered behavior. This page preserves the original design and qualification plan; research-era implementation statements below are historical.
 This is the proposed public contract for [boxed protocols](../boxed-protocols.md).
 It is not implemented. All new syntax in this page is illustrative.
 
@@ -23,7 +23,7 @@ the collection operation's existing ownership contract applies to that box.
 The proposal must not promise that a failed insertion returns its argument.
 Programs preserving existing state should allocate detached replacement values
 before moving state into them, as taught in
-[recursive insertion](../../../tutorial/09-generics/recursive-insertion.md).
+[recursive insertion](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/09-generics/recursive-insertion.md).
 
 There is no implicit concrete-to-erased conversion on assignment, argument
 passing, return, or collection insertion. `Box[P](../../boxed-protocols/value)` is the explicit

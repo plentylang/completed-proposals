@@ -2,7 +2,7 @@
 
 **Approved and implemented in local PR #1254.** This records the rationale
 behind the [single-origin view-class design](../view-classes.md). The
-[view-class reference](../../../design/language/05-ownership/view-classes.md)
+[view-class reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/05-ownership/view-classes.md)
 is authoritative for implemented programs.
 
 ## Declaration and construction

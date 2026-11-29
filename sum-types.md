@@ -1,8 +1,8 @@
 # Sum types and enums
 
-> **Status: Implemented.** [Enums](../../design/language/03-types/enums.md),
-> [matching](../../design/language/04-expressions/matching.md), and
-> [sums and propagation](../../design/language/08-errors/01-sums-and-propagation.md)
+> **Status: Implemented.** [Enums](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/enums.md),
+> [matching](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/04-expressions/matching.md), and
+> [sums and propagation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/01-sums-and-propagation.md)
 > own the contract.
 >
 > **Shipped differently:** enums are inline values and construction allocates
@@ -10,11 +10,11 @@
 > and `Err` take their type from context, and `?` exists. Unit payloads such as
 > `Result[(), E]` are accepted. Recursive enums are accepted through `Box[T]` or
 > a collection. An owned `match` moves an affine scrutinee, and
-> [borrowed matching](../../design/language/05-ownership/06-borrowed-matching.md)
+> [borrowed matching](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/05-ownership/06-borrowed-matching.md)
 > exists. Generic enums and `Variant.new(...)` were added. Patterns nest,
 > combine with `|`, and take no type arguments. Integer, `str`, and `bool`
 > literals are patterns, and `match` accepts those types as scrutinees; see
-> [matching](../../design/language/04-expressions/matching.md). The examples'
+> [matching](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/04-expressions/matching.md). The examples'
 > module-scope statements are no longer accepted.
 >
 > Omitting a user-defined enum's qualifier was declined: a bare name is always
@@ -23,7 +23,7 @@
 > **Shipped since this proposal:** enum methods and protocol satisfaction,
 > [human-readable reports](error-formatting.md), and
 > [general anonymous sums](error-sets.md), and bounded large dense integer/tag
-> jump tables (issue #395; [measurements](../../development/profiling-match-results.md#dense-match-dispatch)).
+> jump tables (issue #395; [measurements](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/profiling-match-results.md#dense-match-dispatch)).
 >
 > **Remaining:** deep operations on recursive enums
 > (B33). Guards, enums as dictionary keys or set elements, and `match` as an
@@ -223,7 +223,7 @@ only loads payload fields inside the selected case. A verified exhaustive match
 still traps on an invalid runtime tag to expose compiler/runtime bugs. Keep a
 compare chain for small or sparse sets. Sets of at least 256 distinct contiguous
 integer/tag values use a bounded jump table (issue #395). The
-[B19 measurements](../../development/profiling-match-results.md#dense-match-dispatch) support
+[B19 measurements](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/profiling-match-results.md#dense-match-dispatch) support
 that conservative policy; smaller matches can regress with tables.
 
 Allocation and enum type metadata should live behind a small runtime interface.

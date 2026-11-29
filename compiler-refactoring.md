@@ -3,10 +3,10 @@
 > **Status: Completed.** Steps 1–6 are implemented (issues #691–#696), and
 > the legacy stack syntax is removed (issue #698). Replayable module lowering
 > remains a design. No speedup is claimed. The
-> [frontend reference](../../design/toolchain/02-architecture/frontend.md) and
-> [cache reference](../../design/toolchain/02-architecture/cache.md) describe current
+> [frontend reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/frontend.md) and
+> [cache reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/cache.md) describe current
 > behavior. Remaining scope and priority belong to B17/B19 in the
-> [backlog](../../backlog.md).
+> [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## Assessment and scope
 
@@ -90,17 +90,17 @@ Several unimplemented plans meet these boundaries:
   recorder whose lifetime is explicit.
 - B19 module caching needs the replay contract in
   [replayable module results](compiler-refactoring/module-results.md).
-- B20's [GCC proposal](../codegen-gcc.md) would consume checked operations;
+- B20's [GCC proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/codegen-gcc.md) would consume checked operations;
   a separate checker module and, later, function IDs in the IR affect what a
   second backend must reimplement. The [Rust-source exploration](rust-source-backend.md)
   also examined this boundary, but was rejected on 2026-11-14 with no further
   implementation planned.
-- [Language editions](../language-editions.md) would need per-module options to
+- [Language editions](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/language-editions.md) would need per-module options to
   flow through lowering, which explicit lowering state makes easier.
 
 ## Existing work not to redo
 
-The [performance delivery record](../../completed-work/performance.md) documents:
+The [performance delivery record](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/completed-work/performance.md) documents:
 
 - issue #302: shared token/type children, callable signatures and FxHash tables;
 - issue #303: borrowed loan-graph operations and reusable liveness buffers;

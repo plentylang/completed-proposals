@@ -1,8 +1,8 @@
 # One immutable `str` with explicit lengths
 
 > **Status: Implemented.** One immutable `str` with byte and scalar lengths
-> shipped. [Text](../../design/facilities/01-builtins/text.md) owns the source
-> contract and [value representation](../../design/toolchain/02-architecture/values.md)
+> shipped. [Text](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/01-builtins/text.md) owns the source
+> contract and [value representation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/values.md)
 > the layout.
 >
 > **Shipped differently:** a string of at most seven bytes is stored inline in
@@ -13,12 +13,12 @@
 > `input() -> Result[Option[str], IoError]`. Slicing, `replace`, `strip`,
 > `join`, and `str.repr` were added later.
 >
-> **Shipped since this proposal:** [std.bytes](../../design/stdlib/bytes.md)
+> **Shipped since this proposal:** [std.bytes](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/stdlib/bytes.md)
 > provides owned binary buffers with explicit fallible allocation, and
-> [byte literals](../../design/language/03-types/bytes.md) provide immutable
+> [byte literals](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/bytes.md) provide immutable
 > `bytes` values.
 > **Remaining:** broader C text/buffer representations (B27). Language-level
-> [slice syntax](../../design/language/04-expressions/slices.md) shipped with
+> [slice syntax](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/04-expressions/slices.md) shipped with
 > issue #579.
 
 ## Language contract
@@ -215,6 +215,6 @@ is explicitly transferred. Importing C text validates UTF-8 and copies into the
 normal representation. FFI declarations and library loading must not dictate
 the default language string layout or add another ordinary string type.
 
-[Foreign text borrows](../../design/facilities/04-interop/borrowing-text.md) shipped
+[Foreign text borrows](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/04-interop/borrowing-text.md) shipped
 the exporting half as `&str as utf8` and `&str as c_string`. Importing C text
 is B27.

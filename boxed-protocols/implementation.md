@@ -1,9 +1,9 @@
 # Boxed protocol implementation design
 
-**Implementation note:** the [current reference](../../../design/language/07-generics/boxed-protocols.md) describes delivered behavior. This page preserves the original design and qualification plan; research-era implementation statements below are historical.
+**Implementation note:** the [current reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/boxed-protocols.md) describes delivered behavior. This page preserves the original design and qualification plan; research-era implementation statements below are historical.
 This supports the [boxed protocol proposal](../boxed-protocols.md). The source
 map describes base `bb97038b`; representation and IR names below are suggestions,
-not implemented APIs. Scheduling belongs to B29 in the [backlog](../../../backlog.md).
+not implemented APIs. Scheduling belongs to B29 in the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## Reuse a concrete owner with an erased call interface
 
@@ -154,7 +154,7 @@ callables. Borrow-carrying output must be recognized structurally.
 
 ## Relationship to protocol bodies
 
-The [protocol-body proposal](../../protocol-method-bodies.md) specifies defaults,
+The [protocol-body proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/protocol-method-bodies.md) specifies defaults,
 final operations and private-hook grants. It is not a prerequisite here. The
 initial table contains concrete inherent implementations of `pass` requirements.
 

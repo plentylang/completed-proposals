@@ -1,7 +1,7 @@
 # Checked arithmetic blocks
 
 > **Status: Implemented** (issue #557). The
-> [numbers reference](../../design/language/03-types/numbers.md#checked-blocks)
+> [numbers reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/numbers.md#checked-blocks)
 > defines current behavior; this page records the decisions and rationale.
 
 ## Problem
@@ -34,7 +34,7 @@ r = checked:
 
 `checked:` opens an indented suite whose last expression is the value. The
 block's type is `Result[T, E]`, where `E` is the
-[anonymous sum](../../design/language/03-types/anonymous-sums.md) of
+[anonymous sum](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/anonymous-sums.md) of
 `OverflowError[T]` per operand width and `ZeroDivisionError` that its
 operators can produce. The first failure exits the block with `Err`.
 
@@ -102,5 +102,5 @@ comparison is recorded in the PR for issue #557.
 
 - Class-destructuring patterns for `OverflowError` landed with issue #558:
   `case Err(OverflowError(wrapped))`; see
-  [class patterns](../../design/language/04-expressions/matching.md#class-patterns).
+  [class patterns](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/04-expressions/matching.md#class-patterns).
 - Checked shifts and casts, if a use case needs them.

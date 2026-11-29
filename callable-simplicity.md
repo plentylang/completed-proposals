@@ -1,13 +1,13 @@
 # Callable surface review
 
 > **Status: Implemented** (B31).
-> [Function values](../../design/language/06-functions/02-function-values.md),
-> [closures](../../design/language/06-functions/03-closures.md), and
-> [consuming and stored closures](../../design/language/06-functions/04-consuming-and-stored-closures.md)
+> [Function values](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/02-function-values.md),
+> [closures](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/03-closures.md), and
+> [consuming and stored closures](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/04-consuming-and-stored-closures.md)
 > own the contract.
 >
 > **Shipped since this review:** explicit fallible
-> [shared-call erasure](../../design/language/06-functions/05-boxed-callables.md)
+> [shared-call erasure](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/05-boxed-callables.md)
 > supports heterogeneous callback storage. Mutable/consuming erased modes and
 > generator-containing stored environments remain B32; stored borrows remain B11.
 
@@ -54,14 +54,14 @@ A registry of named callbacks needs only a collection of `Callable` values.
 A callback plus explicit state can already be a generic class with ordinary
 methods. Filtering, dispatching, and adapting these callbacks are library code;
 they need no new invocation syntax or builtin registry type.
-[Concrete owned environments](../../design/language/06-functions/04-consuming-and-stored-closures.md) now use ordinary
+[Concrete owned environments](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/06-functions/04-consuming-and-stored-closures.md) now use ordinary
 typed owner slots. Heterogeneous erasure still needs a separate representation and
 lifetime contract before library code can build an arbitrary closure registry.
 
 The teaching path is named function values, then ordinary inferred closures,
 then a reusable generic callback API. Factory annotations, borrowed captures,
 and consuming callbacks are optional extensions for concrete use cases. The
-[functions chapter](../../tutorial/10-functions/index.md) marks that shorter path. Existing advanced
+[functions chapter](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/tutorial/10-functions/index.md) marks that shorter path. Existing advanced
 lessons remain referenceable, so simplifying the entry path loses no examples.
 
 This review does not claim that the current names must be permanent. It records

@@ -13,17 +13,17 @@
 
 | Topic | Outcome | Reference or backlog |
 | --- | --- | --- |
-| Entry point | Implemented; `main` also returns `Result[(), E]` or `Result[i32, E]` | [Entry point](../../design/language/02-source/entrypoint.md) |
-| Modules and visibility | Implemented | [Modules](../../design/language/02-source/modules.md), [visibility](../../design/language/02-source/visibility.md); B17 |
-| C interoperation | Implemented: `.plentyi` interfaces, adapters, exports, runtime loading | [Interop](../../design/facilities/04-interop/index.md); B27, B28 |
-| Context managers | Implemented, with `with &mut existing` | [Resource scopes](../../design/language/08-errors/03-resource-scopes.md) |
-| Generics | Implemented; bodies are checked per instance, not against bounds | [Generics](../../design/language/07-generics/index.md); B29 |
-| Allocation | Implemented: allocating operations return `Result`. Class, tuple, enum, generator, and range values are inline and construct without allocation; a fallible class initializer returns `Result` | [Allocation and traps](../../design/language/08-errors/02-allocation-and-traps.md) |
+| Entry point | Implemented; `main` also returns `Result[(), E]` or `Result[i32, E]` | [Entry point](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/entrypoint.md) |
+| Modules and visibility | Implemented | [Modules](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/modules.md), [visibility](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/02-source/visibility.md); B17 |
+| C interoperation | Implemented: `.plentyi` interfaces, adapters, exports, runtime loading | [Interop](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/04-interop/index.md); B27, B28 |
+| Context managers | Implemented, with `with &mut existing` | [Resource scopes](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/03-resource-scopes.md) |
+| Generics | Implemented; bodies are checked per instance, not against bounds | [Generics](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/07-generics/index.md); B29 |
+| Allocation | Implemented: allocating operations return `Result`. Class, tuple, enum, generator, and range values are inline and construct without allocation; a fallible class initializer returns `Result` | [Allocation and traps](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/02-allocation-and-traps.md) |
 | Allocators | Not implemented; objects only record an internal allocator | B13 |
-| Error propagation | Implemented, including anonymous-sum widening; `Failure` erasure remains a deliberate last resort | [Error composition](error-composition.md), [sums and propagation](../../design/language/08-errors/01-sums-and-propagation.md); B14/B71 |
-| Parallelism | Implemented: scoped threads, bounded channels, ordered `pool.map` and fixed-tree reduction; automatic parallelization deferred | [Concurrency](../../design/facilities/03-concurrency/index.md); B24 |
-| SIMD | Partly: optimized builds vectorize one constant-comparison `filter` and `count()` on `i32`/`u32` `clist` columns; portable `std.simd` remains a [proposal](../std-simd.md) | [Automatic SIMD counts](../../design/facilities/01-builtins/clists.md#automatic-simd-counts); B23 |
-| Runnable lessons | Implemented as executable Markdown; literate lesson sources not adopted | [Runnable documentation](../../development/workflow.md#runnable-documentation), [decision](entrypoints-modules-and-tutorials.md) |
+| Error propagation | Implemented, including anonymous-sum widening; `Failure` erasure remains a deliberate last resort | [Error composition](error-composition.md), [sums and propagation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/08-errors/01-sums-and-propagation.md); B14/B71 |
+| Parallelism | Implemented: scoped threads, bounded channels, ordered `pool.map` and fixed-tree reduction; automatic parallelization deferred | [Concurrency](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/03-concurrency/index.md); B24 |
+| SIMD | Partly: optimized builds vectorize one constant-comparison `filter` and `count()` on `i32`/`u32` `clist` columns; portable `std.simd` remains a [proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/std-simd.md) | [Automatic SIMD counts](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/facilities/01-builtins/clists.md#automatic-simd-counts); B23 |
+| Runnable lessons | Implemented as executable Markdown; literate lesson sources not adopted | [Runnable documentation](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/development/workflow.md#runnable-documentation), [decision](entrypoints-modules-and-tutorials.md) |
 
 ## Recommendations at the baseline
 
@@ -182,7 +182,7 @@ this does not require reviving the JIT. Initially retain loaded libraries for th
 process lifetime, and defer retained or foreign-thread callbacks until their
 ownership and synchronization rules exist.
 
-The [FFI and dynamic libraries proposal](../ffi-and-dynamic-libraries.md) documents
+The [FFI and dynamic libraries proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/ffi-and-dynamic-libraries.md) documents
 the contract fields, current backend assumptions, and staged delivery plan.
 
 ## Recoverable allocation is an architectural commitment
@@ -230,7 +230,7 @@ make predictable service-level refusal practical, although operating-system
 overcommit means no language can guarantee recovery from every physical-memory
 exhaustion event.
 
-The [memory, parallelism, and SIMD proposal](../memory-parallelism-and-simd.md) gives
+The [memory, parallelism, and SIMD proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/memory-parallelism-and-simd.md) gives
 the allocation audit, failure guarantees, allocator design, and sources.
 
 ## Parallelism and SIMD
@@ -290,7 +290,7 @@ references are in the [tutorial workflow proposal](entrypoints-modules-and-tutor
 ## Work tracking
 
 The original cross-feature implementation sequence has been retired. The
-[backlog](../../backlog.md) is the single maintained list of remaining work and
-proposed order; the [implementation status](../../design/toolchain/02-architecture/support.md)
+[backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md) is the single maintained list of remaining work and
+proposed order; the [implementation status](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/02-architecture/support.md)
 records the result. The sections above preserve the design reasoning and open
 questions from this review, not a current task queue.

@@ -2,14 +2,14 @@
 
 **Status: Approved and implemented in local PR #1254, 2026-11-14.** This is
 the step-2 decision requested by issue #945 and comment #2869. The
-[view-class reference](../../design/language/05-ownership/view-classes.md) describes
+[view-class reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/05-ownership/view-classes.md) describes
 implemented behavior. Its [qualification record](view-classes/implementation.md)
 records implementation boundaries and the user-accepted explicit-initializer
 contract for multiple shared fields. Generated constructors do not infer
 relationships between independent borrowed inputs. The step-2 approval did
 not include the separate iterator protocol; the subsequently authorized
-[step-3 protocol](../../design/language/09-iteration/08-user-iterators.md) now
-uses these records. Broader borrowing remains B11 in the [backlog](../../backlog.md).
+[step-3 protocol](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/09-iteration/08-user-iterators.md) now
+uses these records. Broader borrowing remains B11 in the [backlog](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/backlog.md).
 
 ## The decision
 

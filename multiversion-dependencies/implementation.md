@@ -1,7 +1,7 @@
 # Resolver and compiler implementation
 
 Companion to the [implemented multiple-version design](../multiversion-dependencies.md).
-The [package reference](../../../design/toolchain/01-building/packages.md)
+The [package reference](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/toolchain/01-building/packages.md)
 owns the user contract. This page records implementation boundaries and format
 migration, rather than a separate work queue.
 
