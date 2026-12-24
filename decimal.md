@@ -154,7 +154,7 @@ and the two values hash equally. Plenty exposes the numeric comparison through
    coefficients without allocating. `1.0` and `1.00` give `Order.Equal`.
    [`@no_equality`](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/design/language/03-types/classes.md#opting-out-of-equality)
    makes `==` and `!=` a compile-time error, including for containers of
-   decimals. Numeric operators through the [ordering proposal](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/user-type-ordering.md)
+   decimals. Numeric operators through the [ordering proposal](user-type-ordering.md)
    (B37) can be considered separately.
 2. **Keys: a key projection.** Issue #1026 delivers dictionary keys and set
    members. The runtime hashes and compares the coefficient without trailing

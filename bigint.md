@@ -251,7 +251,7 @@ def parse(text: &str, radix: i64) -> Result[BigInt, ParseError | AllocError]
 - **Equality and ordering.** `==` is structural, so it is correct only if the
   representation is canonical. Every value that fits in `i64` is `Small`, and
   limbs carry no high zeros. Classes have no ordering operators until the
-  [user-defined ordering](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/user-type-ordering.md) proposal's `__cmp__` lands, so
+  [user-defined ordering](user-type-ordering.md) proposal's `__cmp__` lands, so
   `cmp` is a method for now. The implemented `BigInt` is not a dictionary
   key because its magnitude storage includes a list, which is not a supported
   structural key field.

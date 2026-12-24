@@ -370,7 +370,7 @@ recommended now.
 
 ## Ordering and sorted maps
 
-Out of scope. [User-defined ordering](https://github.com/plentylang/plenty/blob/54cec2da61aa9227c91cdb6c00bdb18709dfb068/book/src/proposals/user-type-ordering.md) faces the same
+Out of scope. [User-defined ordering](user-type-ordering.md) faces the same
 choice for `<` and `sort`: `compare` (`aggregates.rs:808`) is descriptor-
 interpreted like `hash`, and the same derived, structural rule keeps ordering
 consistent with equality. A sorted map would need both bounds; if ordering is
