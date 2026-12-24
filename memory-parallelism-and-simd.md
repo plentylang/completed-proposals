@@ -22,7 +22,7 @@
 > page's configured-default recommendation: allocator selection should be explicit,
 > with retained owners and no implicit fallback. Their narrow std prototype does
 > not migrate builtin allocation. This page retains the original B13 rationale.
-> The newer [portable `std.simd` proposal](https://github.com/plentylang/plenty/blob/992922d67f7d01fc34a288d3e8cd0368dc6efe07/book/src/proposals/std-simd.md) refines B23 with an API contract,
+> The newer [portable `std.simd` proposal](std-simd.md) refines B23 with an API contract,
 > automatic pipeline SIMD and measured backend evidence.
 > The completed [allocation audit](allocation-audit.md) and
 > [native concurrency contract](native-concurrency.md) record the
@@ -393,8 +393,8 @@ for these operations, but should not silently change ordinary loop semantics.
 ## SIMD that fits Cranelift
 
 This is the original backend assessment, not an outstanding initial SIMD plan.
-The [explicit implementation record](https://github.com/plentylang/plenty/blob/992922d67f7d01fc34a288d3e8cd0368dc6efe07/book/src/proposals/std-simd/implementation.md) describes the
-shipped API and representation limits; the [portable SIMD proposal](https://github.com/plentylang/plenty/blob/992922d67f7d01fc34a288d3e8cd0368dc6efe07/book/src/proposals/std-simd.md)
+The [explicit implementation record](std-simd/implementation.md) describes the
+shipped API and representation limits; the [portable SIMD proposal](std-simd.md)
 separates delivered subsets from broader transformations. Current values use
 copyable inline enums, with bounded local promotion to vector registers, rather
 than a public packed-vector layout or vector C ABI. The initial automatic
@@ -485,7 +485,7 @@ Any future recovering-insertion API would be a separate design, not an unresolve
 contract for today's operations. Allocator handle lifetimes and buffer routing
 remain open B13 design questions. Published SIMD operations already have scalar
 contracts; broader operations require separate decisions in the
-[portable SIMD design](https://github.com/plentylang/plenty/blob/992922d67f7d01fc34a288d3e8cd0368dc6efe07/book/src/proposals/std-simd.md).
+[portable SIMD design](std-simd.md).
 
 The private lowering contract is not a frozen ABI or a public C representation;
 it must leave room for future FFI, vector values, target-specific calling
